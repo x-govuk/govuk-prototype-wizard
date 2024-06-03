@@ -36,15 +36,15 @@
     "access": "public"
   },
   "dependencies": {
-    "lodash.get": "^4.2.0",
-    "lodash.topath": "^4.2.0"
+    "lodash.get": "^4.4.2",
+    "lodash.topath": "^4.5.2"
   },
   "engines": {
     "node": ">=24"
   },
   "devDependencies": {
     "@x-govuk/eslint-config": "^0.0.3",
-    "np": "^9.2.0",
-    "prettier": "^3.1.0"
+    "np": "^12.1.1",
+    "prettier": "^3.10.3"
   }
 }
