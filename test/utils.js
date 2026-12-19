@@ -1,7 +1,7 @@
-const assert = require('node:assert/strict')
-const { describe, it } = require('node:test')
+import assert from 'node:assert/strict'
+import { describe, it } from 'node:test'
 
-const utils = require('../lib/utils.js')
+import * as utils from '../lib/utils.js'
 
 describe('Utility functions', () => {
   it('Gets path to fork', async (t) => {

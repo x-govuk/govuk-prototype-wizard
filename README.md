@@ -124,7 +124,8 @@ In this example we:
 ### Create a user journey
 
 ```js
-const wizard = require('@x-govuk/govuk-prototype-wizard')
+import wizard from '@x-govuk/govuk-prototype-wizard'
+
 const exampleWizard = (req) => {
   const journey = {
     '/wizard/start': {},
@@ -137,7 +138,8 @@ const exampleWizard = (req) => {
   }
   return wizard(journey, req)
 }
-module.exports = exampleWizard
+
+export default exampleWizard
 ```
 
 ### Set up the routes
@@ -146,7 +148,7 @@ module.exports = exampleWizard
 2. Post each form back to itself, evaluate the paths and redirect to the calculated next page
 
 ```js
-const exampleWizard = require('example-wizard.js')
+import exampleWizard from './example-wizard.js'
 
 router.all('/wizard/:view', (req, res, next) => {
   res.locals.paths = exampleWizard(req)

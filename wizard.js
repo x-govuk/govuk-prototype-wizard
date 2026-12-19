@@ -1,4 +1,4 @@
-const utils = require('./lib/utils.js')
+import * as utils from './lib/utils.js'
 
 /**
  * Get next, back and current paths in user journey
@@ -46,4 +46,7 @@ const wizard = (journey, req) => {
   }
 }
 
-module.exports = wizard
+export default wizard
+
+// Allow CommonJS consumers to `require()` the wizard function directly
+export { wizard as 'module.exports' }
