@@ -16,7 +16,9 @@
   "files": [
     "lib"
   ],
+  "type": "module",
   "main": "wizard.js",
+  "exports": "./wizard.js",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/x-govuk/govuk-prototype-wizard.git"
