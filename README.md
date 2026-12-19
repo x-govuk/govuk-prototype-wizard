@@ -6,7 +6,7 @@ Use it with the [GOV.UK Prototype Kit](https://prototype-kit.service.gov.uk/docs
 
 ## Requirements
 
-Node.js v18 or later.
+Node.js v24 or later.
 
 ## Installation
 
